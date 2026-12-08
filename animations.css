@@ -1,21 +1,96 @@
 /* ==========================================================================
-   MAGIC BOX — Editorial Hero & Scroll Header Styles
+   MAGIC BOX — Editorial Hero Choreography & UI Polish
    ========================================================================== */
 
-.mb-hero-col-item {
-  will-change: transform, opacity;
+/* Descender-safe baseline mask for Bricolage Grotesque display lines */
+.mb-line-mask {
+  display: block;
+  overflow: hidden;
+  padding-top: 0.04em;
+  margin-top: -0.04em;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
 }
 
-.mb-hero-frame {
-  will-change: transform, opacity;
-}
-
-.mb-hero-frame img {
+.mb-line-inner {
+  display: block;
+  transform-origin: 0% 100%;
   will-change: transform;
+}
+
+/* Horizontal wipe utility (CSS var avoids Chrome clip-path interpolation bugs) */
+.mb-wipe-x {
+  --mb-wipe-right: 100%;
+  clip-path: inset(0% var(--mb-wipe-right) 0% 0%);
+  will-change: clip-path;
+}
+
+/* Hero photo shutter frame — locked 1.375rem corners on every screen size */
+.mb-hero-shutter {
+  --mb-clip-top: 100%;
+  position: relative;
+  isolation: isolate;
+  clip-path: inset(var(--mb-clip-top) 0% 0% 0% round 1.375rem);
+  will-change: clip-path;
+}
+
+.mb-hero-shutter img {
+  will-change: transform;
+}
+
+/* Subtle warm cocoa photographic veil that lifts during shutter reveal */
+.mb-hero-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(43, 17, 5, 0.28) 0%,
+    rgba(43, 17, 5, 0.08) 100%
+  );
+  will-change: opacity;
+}
+
+/* Crisp masked directional arrow pass-through on Order Now (button stays still) */
+.mb-arrow-slot {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15em;
+  height: 1.15em;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.mb-arrow-slot .mb-arrow-main,
+.mb-arrow-slot .mb-arrow-clone {
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.mb-arrow-slot .mb-arrow-clone {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(-125%);
+}
+
+.mb-btn-arrow-hover:hover .mb-arrow-main,
+.mb-btn-arrow-hover:focus-visible .mb-arrow-main {
+  transform: translateX(125%);
+}
+
+.mb-btn-arrow-hover:hover .mb-arrow-clone,
+.mb-btn-arrow-hover:focus-visible .mb-arrow-clone {
+  transform: translateX(0%);
 }
 
 /* Scroll-aware sticky header elevation */
 header.mb-scrolled {
   box-shadow: 0 10px 30px -16px rgba(43, 17, 5, 0.14);
-  border-bottom-color: rgba(222, 203, 164, 1);
+  border-bottom-color: #DECBA4;
 }
