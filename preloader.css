@@ -1,0 +1,224 @@
+/* ==========================================================================
+   MAGIC BOX — Awwwards-Style Editorial Unboxing Preloader
+   Palette: Roasted Cocoa (#2B1105), Butter Cream (#FBF3DE),
+            Saffron (#EA580C), Pistachio (#C5DC8D)
+   ========================================================================== */
+
+html.mb-is-loading,
+html.mb-is-loading body {
+  overflow: hidden !important;
+  height: 100%;
+}
+
+#mb-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: all;
+  isolation: isolate;
+}
+
+/* Trailing brand-accent sheet revealed briefly as main curtain lifts */
+.mb-loader-underlay {
+  position: absolute;
+  inset: 0;
+  background-color: #C5DC8D;
+  will-change: transform;
+}
+
+/* Primary Roasted Cocoa stage */
+.mb-loader-curtain {
+  position: absolute;
+  inset: 0;
+  background-color: #2B1105;
+  color: #FBF3DE;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  overflow: hidden;
+  will-change: transform;
+}
+
+/* Subtle warm paper grain for tactile kraft feel */
+.mb-loader-curtain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: radial-gradient(rgba(251, 243, 222, 0.9) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Top & Bottom editorial rails */
+.mb-loader-top,
+.mb-loader-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.mb-loader-top {
+  align-items: center;
+}
+
+.mb-loader-meta {
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(251, 243, 222, 0.68);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mb-loader-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 9999px;
+  background-color: #C5DC8D;
+  display: inline-block;
+}
+
+.mb-loader-status {
+  color: #C5DC8D;
+  text-align: right;
+}
+
+/* Centerpiece stack */
+.mb-loader-center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.1rem, 2.4vh, 1.75rem);
+  margin: auto 0;
+}
+
+/* Masked editorial snack-box photo reel */
+.mb-loader-frame {
+  --mb-top: 100%;
+  --mb-bottom: 0%;
+  position: relative;
+  width: clamp(210px, 24vw, 320px);
+  aspect-ratio: 4 / 3;
+  border-radius: 1rem;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #3A190A;
+  border: 1px solid rgba(251, 243, 222, 0.16);
+  box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.55);
+  clip-path: inset(var(--mb-top) 0% var(--mb-bottom) 0% round 1rem);
+  will-change: clip-path, transform;
+}
+
+.mb-loader-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 80%;
+  opacity: 0;
+  transform: scale(1.12);
+  will-change: transform, opacity;
+}
+
+.mb-loader-slide:first-child {
+  opacity: 1;
+}
+
+/* Masked Brand Wordmark */
+.mb-loader-wordmark {
+  display: flex;
+  align-items: baseline;
+  gap: 0.28em;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: clamp(2.1rem, 5.2vw, 4.25rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.mb-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.mb-mask-inner {
+  display: inline-block;
+  transform: translateY(115%);
+  will-change: transform;
+}
+
+.mb-word-magic {
+  color: #FBF3DE;
+}
+
+.mb-word-box {
+  color: #EA580C;
+}
+
+/* Tagline + Kinetic Counter */
+.mb-loader-tagline {
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: clamp(0.75rem, 1vw, 0.9rem);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #C5DC8D;
+}
+
+.mb-loader-counter {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: #FBF3DE;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.mb-loader-percent {
+  font-size: 0.42em;
+  color: #EA580C;
+  margin-left: 0.12em;
+}
+
+/* Razor-thin Saffron kraft-seal progress line at bottom edge */
+.mb-loader-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background-color: rgba(251, 243, 222, 0.1);
+  z-index: 3;
+}
+
+.mb-loader-bar {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #EA580C 0%, #C5DC8D 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+@media (max-width: 640px) {
+  .mb-loader-tagline {
+    max-width: 11rem;
+    line-height: 1.35;
+  }
+}

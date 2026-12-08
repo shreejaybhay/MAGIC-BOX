@@ -1,0 +1,21 @@
+/* ==========================================================================
+   MAGIC BOX — Editorial Hero & Scroll Header Styles
+   ========================================================================== */
+
+.mb-hero-col-item {
+  will-change: transform, opacity;
+}
+
+.mb-hero-frame {
+  will-change: transform, opacity;
+}
+
+.mb-hero-frame img {
+  will-change: transform;
+}
+
+/* Scroll-aware sticky header elevation */
+header.mb-scrolled {
+  box-shadow: 0 10px 30px -16px rgba(43, 17, 5, 0.14);
+  border-bottom-color: rgba(222, 203, 164, 1);
+}

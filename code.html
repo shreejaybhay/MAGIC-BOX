@@ -1,0 +1,2094 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAGIC BOX — Every Box A Little Magic | Pune Snack &amp; Meal Boxes</title>
+  <meta name="description"
+    content="Order curated snack boxes, meal boxes, sweets, drinks, custom Magic Boxes, and corporate bulk hampers across Pune with same-day &amp; scheduled delivery slots.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..600,0..1,0&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FDF9F0',
+              100: '#FBF3DE',
+              200: '#F3E7CA',
+              300: '#E5D5B4',
+            },
+            card: {
+              DEFAULT: '#F3E6C8',
+              hover: '#EDE0BE',
+              border: '#DECBA4',
+            },
+            cocoa: {
+              950: '#1D0B03',
+              900: '#2B1105',
+              700: '#5C3A29',
+              500: '#856250',
+            },
+            saffron: {
+              600: '#C84705',
+              500: '#EA580C',
+              100: '#FFF0E6',
+            },
+            pistachio: {
+              400: '#B5D074',
+              300: '#C5DC8D',
+              100: '#ECF5D5',
+            },
+            veg: '#15803D',
+            nonveg: '#DC2626',
+            whatsapp: '#16A34A',
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 1px 2px rgba(43, 17, 5, 0.04), 0 8px 24px -12px rgba(43, 17, 5, 0.08)',
+            'card-hover': '0 4px 12px rgba(43, 17, 5, 0.06), 0 18px 36px -14px rgba(43, 17, 5, 0.14)',
+            'btn': '0 1px 2px rgba(43, 17, 5, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.2)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html {
+      font-size: 16px;
+    }
+
+    @media (min-width: 1440px) {
+      html {
+        /* Scales smoothly from 100% (16px) at 1440px up to 150% (24px) on big PC monitors */
+        font-size: clamp(16px, 0.9375vw + 2.5px, 24px);
+      }
+    }
+
+    body {
+      background-color: #FBF3DE;
+      color: #2B1105;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+
+    .font-display {
+      font-optical-sizing: auto;
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+      line-height: 1;
+      user-select: none;
+    }
+
+    .icon-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 20;
+    }
+
+    /* Remove native summary arrow */
+    details>summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details[open]>summary .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Subtle tactile ticket notch for coupons */
+    .coupon-divider {
+      background-image: linear-gradient(to bottom, rgba(43, 17, 5, 0.22) 50%, transparent 50%);
+      background-size: 1px 10px;
+      background-repeat: repeat-y;
+    }
+
+    /* Hide scrollbar for horizontal mobile scrollers */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+  <link rel="stylesheet" href="preloader.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+
+<body class="font-sans antialiased selection:bg-pistachio-300 selection:text-cocoa-900 pb-20 lg:pb-0">
+  <div id="mb-preloader" aria-hidden="true"></div>
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-cocoa-900 text-cream-100 text-xs sm:text-sm py-2 px-4 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+      <span class="inline-flex items-center gap-1.5 font-medium">
+        <span class="w-1.5 h-1.5 rounded-full bg-pistachio-300"></span>
+        Free Pune delivery on orders ₹499+ with code <strong
+          class="font-mono text-pistachio-300 tracking-wide">PUNEFREE</strong>
+      </span>
+      <span class="hidden sm:inline text-cocoa-500">|</span>
+      <button type="button" data-open-bulk-modal
+        class="underline underline-offset-2 text-pistachio-300 hover:text-white transition-colors font-medium">
+        Ordering 25+ Corporate Boxes? Get a quote in 30 mins →
+      </button>
+    </div>
+  </div>
+
+  <!-- 1. STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-cream-100/95 backdrop-blur-md border-b border-card-border/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Wordmark -->
+      <a href="#top"
+        class="inline-flex items-baseline gap-1 font-display text-[1.375rem] font-extrabold tracking-[-0.04em] shrink-0 group"
+        aria-label="MAGIC BOX Home">
+        <span class="text-cocoa-900">MAGIC</span>
+        <span class="text-saffron-500 transition-transform duration-200 group-hover:translate-x-0.5">BOX</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+        <a href="#categories" class="text-sm font-medium text-cocoa-700 hover:text-cocoa-900 transition-colors">Shop</a>
+        <a href="#best-sellers" class="text-sm font-medium text-cocoa-700 hover:text-cocoa-900 transition-colors">Snack
+          Boxes</a>
+        <a href="#featured-boxes" class="text-sm font-medium text-cocoa-700 hover:text-cocoa-900 transition-colors">Meal
+          Boxes</a>
+        <a href="#build-your-box"
+          class="text-sm font-semibold text-saffron-600 hover:text-saffron-500 transition-colors inline-flex items-center gap-1.5">
+          Build Your Box
+          <span class="inline-block w-1.5 h-1.5 rounded-full bg-saffron-500"></span>
+        </a>
+        <a href="#corporate-bulk"
+          class="text-sm font-medium text-cocoa-700 hover:text-cocoa-900 transition-colors">Corporate &amp; Bulk</a>
+        <a href="#offers" class="text-sm font-medium text-cocoa-700 hover:text-cocoa-900 transition-colors">Offers</a>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="flex items-center gap-2">
+        <button id="open-search-btn" type="button" aria-label="Search snacks and boxes"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-card hover:bg-card-hover border border-card-border hover:border-cocoa-900/30 text-cocoa-900 transition-all active:scale-95">
+          <span class="material-symbols-outlined text-[1.25rem]" aria-hidden="true">search</span>
+        </button>
+
+        <button id="open-cart-btn" type="button" aria-label="Open shopping cart"
+          class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-card hover:bg-card-hover border border-card-border hover:border-cocoa-900/30 text-cocoa-900 transition-all active:scale-95">
+          <span class="material-symbols-outlined text-[1.25rem]" aria-hidden="true">shopping_bag</span>
+          <span id="header-cart-count"
+            class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-saffron-500 text-white text-[0.6875rem] font-bold tabular-nums ring-2 ring-cream-100">2</span>
+        </button>
+
+        <a href="https://wa.me/919823045120?text=Hello%20Magic%20Box%2C%20I%20would%20like%20to%20place%20an%20order%20in%20Pune."
+          target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-2 bg-cocoa-900 hover:bg-cocoa-950 text-cream-50 text-sm font-semibold pl-3.5 pr-4 py-2.5 rounded-full transition-all active:scale-[0.98]">
+          <span class="w-2 h-2 rounded-full bg-[#25D366]"></span>
+          <span>WhatsApp</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-card hover:bg-card-hover border border-card-border hover:border-cocoa-900/30 text-cocoa-900 transition-all active:scale-95">
+          <span class="material-symbols-outlined text-[1.375rem]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile Navigation"
+      class="hidden lg:hidden border-t border-card-border bg-cream-100 px-4 py-4 shadow-lg">
+      <div class="grid grid-cols-2 gap-2">
+        <a href="#categories"
+          class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold text-cocoa-900 hover:bg-card transition-colors">Shop
+          Categories</a>
+        <a href="#best-sellers"
+          class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold text-cocoa-900 hover:bg-card transition-colors">Snack
+          Boxes</a>
+        <a href="#featured-boxes"
+          class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold text-cocoa-900 hover:bg-card transition-colors">Meal
+          Boxes</a>
+        <a href="#build-your-box"
+          class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold text-saffron-600 bg-card border border-saffron-500/35">Build
+          Your Box</a>
+        <a href="#corporate-bulk"
+          class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold text-cocoa-900 hover:bg-card transition-colors">Corporate
+          &amp; Bulk</a>
+        <a href="#offers"
+          class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold text-cocoa-900 hover:bg-card transition-colors">Offers
+          &amp; Coupons</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- 2. HERO SECTION -->
+    <section class="py-12 sm:py-16 lg:py-14 lg:min-h-[calc(100vh-10rem)] lg:flex lg:items-center">
+      <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+          <!-- Left Column: Strict 4-Element Hierarchy -->
+          <div class="lg:col-span-5 flex flex-col items-start">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-saffron-600">
+              Pune &amp; PCMC Delivery
+            </p>
+
+            <h1
+              class="mt-4 font-display text-[2.625rem] sm:text-[3.375rem] lg:text-[3.875rem] font-extrabold leading-[1.02] tracking-[-0.035em] text-cocoa-900">
+              Every Box<br>A Little <span class="text-saffron-500">Magic.</span>
+            </h1>
+
+            <p class="mt-5 text-base sm:text-[1.0625rem] leading-relaxed text-cocoa-700 max-w-md">
+              Delicious snacks, meals, drinks &amp; sweets — packed your way for everyday cravings and bulk events.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
+              <a href="#best-sellers"
+                class="inline-flex items-center justify-center gap-2 bg-saffron-500 hover:bg-saffron-600 text-white font-semibold text-[0.9375rem] px-7 py-3.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                <span>Order Now</span>
+                <span class="material-symbols-outlined text-[1.125rem]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#build-your-box"
+                class="inline-flex items-center justify-center bg-transparent hover:bg-card text-cocoa-900 border border-cocoa-900/25 hover:border-cocoa-900 font-semibold text-[0.9375rem] px-6 py-3.5 rounded-xl transition-all active:scale-[0.98]">
+                Build Your Magic Box
+              </a>
+            </div>
+
+            <p class="mt-6 text-sm text-cocoa-500 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+              <button type="button" data-open-bulk-modal
+                class="font-semibold text-cocoa-900 underline decoration-cocoa-900/30 underline-offset-4 hover:decoration-saffron-500 hover:text-saffron-600 transition-colors">
+                Corporate &amp; Bulk Orders
+              </button>
+              <span aria-hidden="true">·</span>
+              <a href="https://wa.me/919823045120?text=Hello%20Magic%20Box%2C%20I%20want%20to%20order%20a%20snack%20box%20in%20Pune."
+                target="_blank" rel="noopener noreferrer"
+                class="font-semibold text-cocoa-900 underline decoration-cocoa-900/30 underline-offset-4 hover:decoration-veg hover:text-veg transition-colors">
+                Order on WhatsApp
+              </a>
+            </p>
+          </div>
+
+          <!-- Right Column: Uncluttered Full-Bleed Editorial Photo -->
+          <div class="lg:col-span-7">
+            <div
+              class="overflow-hidden rounded-[1.375rem] bg-cream-200 aspect-[4/3] ring-1 ring-inset ring-cocoa-900/10 shadow-card-hover">
+              <img src="hero-img.webp"
+                alt="Overhead view of an open Magic Box kraft snack box filled with crunchy masala chips, spicy bhujia, mithai sweets, and a chilled mango craft soda"
+                class="w-full h-full object-cover" fetchpriority="high">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TRUST & VALUE STRIP -->
+    <section aria-label="Key Service Highlights" class="bg-pistachio-300 border-y border-cocoa-900/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-y-3 gap-x-4">
+          <li class="flex items-center gap-2.5 text-sm font-semibold text-cocoa-900">
+            <span class="material-symbols-outlined text-[1.25rem] shrink-0" aria-hidden="true">inventory_2</span>
+            <span>Freshly Packed</span>
+          </li>
+          <li class="flex items-center gap-2.5 text-sm font-semibold text-cocoa-900">
+            <span class="material-symbols-outlined text-[1.25rem] shrink-0" aria-hidden="true">tune</span>
+            <span>Customizable Boxes</span>
+          </li>
+          <li class="flex items-center gap-2.5 text-sm font-semibold text-cocoa-900">
+            <span class="material-symbols-outlined text-[1.25rem] shrink-0" aria-hidden="true">verified</span>
+            <span>Veg &amp; Non-Veg</span>
+          </li>
+          <li class="flex items-center gap-2.5 text-sm font-semibold text-cocoa-900">
+            <span class="material-symbols-outlined text-[1.25rem] shrink-0" aria-hidden="true">two_wheeler</span>
+            <span>Pune Delivery &amp; Pickup</span>
+          </li>
+          <li class="flex items-center gap-2.5 text-sm font-semibold text-cocoa-900 col-span-2 sm:col-span-1">
+            <span class="material-symbols-outlined text-[1.25rem] shrink-0" aria-hidden="true">celebration</span>
+            <span>Perfect for Events</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. SHOP BY CATEGORY -->
+    <section id="categories" class="py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Browse Menu</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Shop by Category</h2>
+          </div>
+          <a href="#best-sellers"
+            class="inline-flex items-center gap-1 text-sm font-semibold text-cocoa-900 hover:text-saffron-600 transition-colors">
+            <span>Explore all products</span>
+            <span class="material-symbols-outlined text-[1.125rem]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
+          <a href="#best-sellers"
+            class="group bg-card hover:bg-card-hover rounded-2xl p-2.5 border border-card-border hover:border-saffron-500/60 transition-all duration-200 flex flex-col">
+            <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+              <img src="Snack-Boxes.webp" alt="Curated Snack Boxes" loading="lazy" decoding="async"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+            <div class="pt-3 pb-1 px-1.5 flex items-center justify-between gap-2">
+              <div>
+                <h3
+                  class="font-display text-base font-bold text-cocoa-900 group-hover:text-saffron-600 transition-colors">
+                  Snack Boxes</h3>
+                <p class="text-xs text-cocoa-700/80 font-medium mt-0.5">18 Boxes</p>
+              </div>
+              <span
+                class="material-symbols-outlined text-[1.125rem] text-cocoa-700 group-hover:text-saffron-600 group-hover:translate-x-0.5 transition-all"
+                aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#featured-boxes"
+            class="group bg-card hover:bg-card-hover rounded-2xl p-2.5 border border-card-border hover:border-saffron-500/60 transition-all duration-200 flex flex-col">
+            <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+              <img src="Fresh-Meal-Boxes.webp" alt="Fresh Meal Boxes" loading="lazy" decoding="async"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+            <div class="pt-3 pb-1 px-1.5 flex items-center justify-between gap-2">
+              <div>
+                <h3
+                  class="font-display text-base font-bold text-cocoa-900 group-hover:text-saffron-600 transition-colors">
+                  Meal Boxes</h3>
+                <p class="text-xs text-cocoa-700/80 font-medium mt-0.5">12 Boxes</p>
+              </div>
+              <span
+                class="material-symbols-outlined text-[1.125rem] text-cocoa-700 group-hover:text-saffron-600 group-hover:translate-x-0.5 transition-all"
+                aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#build-your-box"
+            class="group bg-card hover:bg-card-hover rounded-2xl p-2.5 border border-card-border hover:border-saffron-500/60 transition-all duration-200 flex flex-col">
+            <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+              <img src="Individual-Crunchy-Snacks.webp" alt="Individual Crunchy Snacks" loading="lazy" decoding="async"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+            <div class="pt-3 pb-1 px-1.5 flex items-center justify-between gap-2">
+              <div>
+                <h3
+                  class="font-display text-base font-bold text-cocoa-900 group-hover:text-saffron-600 transition-colors">
+                  Snacks</h3>
+                <p class="text-xs text-cocoa-700/80 font-medium mt-0.5">32 Packs</p>
+              </div>
+              <span
+                class="material-symbols-outlined text-[1.125rem] text-cocoa-700 group-hover:text-saffron-600 group-hover:translate-x-0.5 transition-all"
+                aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#best-sellers"
+            class="group bg-card hover:bg-card-hover rounded-2xl p-2.5 border border-card-border hover:border-saffron-500/60 transition-all duration-200 flex flex-col">
+            <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+              <img src="Mithai-and-Sweets.webp" alt="Mithai and Sweets" loading="lazy" decoding="async"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+            <div class="pt-3 pb-1 px-1.5 flex items-center justify-between gap-2">
+              <div>
+                <h3
+                  class="font-display text-base font-bold text-cocoa-900 group-hover:text-saffron-600 transition-colors">
+                  Sweets</h3>
+                <p class="text-xs text-cocoa-700/80 font-medium mt-0.5">14 Boxes</p>
+              </div>
+              <span
+                class="material-symbols-outlined text-[1.125rem] text-cocoa-700 group-hover:text-saffron-600 group-hover:translate-x-0.5 transition-all"
+                aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#best-sellers"
+            class="group col-span-2 sm:col-span-1 bg-card hover:bg-card-hover rounded-2xl p-2.5 border border-card-border hover:border-saffron-500/60 transition-all duration-200 flex flex-col">
+            <div
+              class="overflow-hidden rounded-xl bg-cream-200 aspect-[2/1] sm:aspect-square ring-1 ring-inset ring-cocoa-900/10">
+              <img src="Chilled-Drinks-and-Beverages.webp" alt="Chilled Drinks and Beverages" loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+            <div class="pt-3 pb-1 px-1.5 flex items-center justify-between gap-2">
+              <div>
+                <h3
+                  class="font-display text-base font-bold text-cocoa-900 group-hover:text-saffron-600 transition-colors">
+                  Drinks</h3>
+                <p class="text-xs text-cocoa-700/80 font-medium mt-0.5">10 Drinks</p>
+              </div>
+              <span
+                class="material-symbols-outlined text-[1.125rem] text-cocoa-700 group-hover:text-saffron-600 group-hover:translate-x-0.5 transition-all"
+                aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BEST SELLERS -->
+    <section id="best-sellers" class="pb-14 lg:pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Most Reordered</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Best Sellers in Pune</h2>
+          </div>
+          <p class="text-sm text-cocoa-700 max-w-sm">Ready-to-ship snack boxes for office desks, hostels, and evening
+            tea.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Card 1 -->
+          <article
+            class="group bg-card hover:bg-card-hover rounded-2xl border border-card-border hover:border-cocoa-900/25 transition-all duration-200 flex flex-col overflow-hidden"
+            data-product-card data-name="Office Tea-Time Snack Box" data-price="249">
+            <div class="relative p-2.5 pb-0">
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Office Tea-Time Snack Box.webp" alt="Office Tea-Time Snack Box" loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <span
+                class="absolute top-5 left-5 inline-flex items-center justify-center w-5 h-5 rounded bg-cream-50 border-[1.5px] border-veg"
+                title="Pure Veg">
+                <span class="w-2.5 h-2.5 rounded-full bg-veg"></span>
+              </span>
+              <span
+                class="absolute top-5 right-5 bg-pistachio-300 text-cocoa-900 text-[0.6875rem] font-bold px-2.5 py-1 rounded-full">Best
+                Seller</span>
+            </div>
+            <div class="p-4 flex flex-col flex-1 justify-between gap-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-cocoa-900 leading-snug">Office Tea-Time Snack Box</h3>
+                <p class="text-[0.8125rem] text-cocoa-700/85 mt-1">Serves 4–5 • 8 Crunchy Packs &amp; Biscuits</p>
+              </div>
+              <div class="pt-3 border-t border-cocoa-900/10 flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between">
+                  <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹249</span>
+                  <span class="text-xs font-semibold text-veg">In Stock • Same-Day</span>
+                </div>
+                <button type="button" data-add-to-cart data-id="office-tea" data-name="Office Tea-Time Snack Box"
+                  data-price="249" data-img="Office Tea-Time Snack Box.webp"
+                  class="w-full bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold py-2.5 px-4 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="group bg-card hover:bg-card-hover rounded-2xl border border-card-border hover:border-cocoa-900/25 transition-all duration-200 flex flex-col overflow-hidden"
+            data-product-card data-name="Crunchy Masala Party Pack" data-price="399">
+            <div class="relative p-2.5 pb-0">
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Crunchy Masala Party Pack.webp" alt="Crunchy Masala Party Pack" loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <span
+                class="absolute top-5 left-5 inline-flex items-center justify-center w-5 h-5 rounded bg-cream-50 border-[1.5px] border-veg"
+                title="Pure Veg">
+                <span class="w-2.5 h-2.5 rounded-full bg-veg"></span>
+              </span>
+              <span
+                class="absolute top-5 right-5 bg-pistachio-300 text-cocoa-900 text-[0.6875rem] font-bold px-2.5 py-1 rounded-full">Party
+                Fav</span>
+            </div>
+            <div class="p-4 flex flex-col flex-1 justify-between gap-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-cocoa-900 leading-snug">Crunchy Masala Party Pack</h3>
+                <p class="text-[0.8125rem] text-cocoa-700/85 mt-1">Serves 6–8 • 12 Assorted Chips &amp; Namkeen</p>
+              </div>
+              <div class="pt-3 border-t border-cocoa-900/10 flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between">
+                  <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹399</span>
+                  <span class="text-xs font-semibold text-veg">In Stock • Same-Day</span>
+                </div>
+                <button type="button" data-add-to-cart data-id="party-pack" data-name="Crunchy Masala Party Pack"
+                  data-price="399" data-img="Crunchy Masala Party Pack.webp"
+                  class="w-full bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold py-2.5 px-4 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            class="group bg-card hover:bg-card-hover rounded-2xl border border-card-border hover:border-cocoa-900/25 transition-all duration-200 flex flex-col overflow-hidden"
+            data-product-card data-name="Classic Mithai & Munch Box" data-price="549">
+            <div class="relative p-2.5 pb-0">
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Classic Mithai & Munch Box.webp" alt="Classic Mithai and Munch Box" loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <span
+                class="absolute top-5 left-5 inline-flex items-center justify-center w-5 h-5 rounded bg-cream-50 border-[1.5px] border-veg"
+                title="Pure Veg">
+                <span class="w-2.5 h-2.5 rounded-full bg-veg"></span>
+              </span>
+              <span
+                class="absolute top-5 right-5 bg-cocoa-900 text-cream-100 text-[0.6875rem] font-bold px-2.5 py-1 rounded-full">Festive
+                Hit</span>
+            </div>
+            <div class="p-4 flex flex-col flex-1 justify-between gap-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-cocoa-900 leading-snug">Classic Mithai &amp; Munch Box
+                </h3>
+                <p class="text-[0.8125rem] text-cocoa-700/85 mt-1">650g • Kaju Katli, Laddoo &amp; Savory Mix</p>
+              </div>
+              <div class="pt-3 border-t border-cocoa-900/10 flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between">
+                  <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹549</span>
+                  <span class="text-xs font-semibold text-veg">Freshly Packed</span>
+                </div>
+                <button type="button" data-add-to-cart data-id="mithai-munch" data-name="Classic Mithai & Munch Box"
+                  data-price="549" data-img="Classic Mithai & Munch Box.webp"
+                  class="w-full bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold py-2.5 px-4 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article
+            class="group bg-card hover:bg-card-hover rounded-2xl border border-card-border hover:border-cocoa-900/25 transition-all duration-200 flex flex-col overflow-hidden"
+            data-product-card data-name="Student Study Fuel Box" data-price="299">
+            <div class="relative p-2.5 pb-0">
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-square ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Student Study Fuel Box.webp" alt="Student Study Fuel Box" loading="lazy" decoding="async"
+                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <span
+                class="absolute top-5 left-5 inline-flex items-center justify-center w-5 h-5 rounded bg-cream-50 border-[1.5px] border-veg"
+                title="Pure Veg">
+                <span class="w-2.5 h-2.5 rounded-full bg-veg"></span>
+              </span>
+              <span
+                class="absolute top-5 right-5 bg-pistachio-300 text-cocoa-900 text-[0.6875rem] font-bold px-2.5 py-1 rounded-full">Kothrud
+                Fav</span>
+            </div>
+            <div class="p-4 flex flex-col flex-1 justify-between gap-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-cocoa-900 leading-snug">Student Study Fuel Box</h3>
+                <p class="text-[0.8125rem] text-cocoa-700/85 mt-1">6 Crunchy Packs + 2 Chilled Iced Coffees</p>
+              </div>
+              <div class="pt-3 border-t border-cocoa-900/10 flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between">
+                  <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹299</span>
+                  <span class="text-xs font-semibold text-veg">In Stock • Same-Day</span>
+                </div>
+                <button type="button" data-add-to-cart data-id="study-fuel" data-name="Student Study Fuel Box"
+                  data-price="299" data-img="Student Study Fuel Box.webp"
+                  class="w-full bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold py-2.5 px-4 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. POPULAR CURATED MAGIC BOXES -->
+    <section id="featured-boxes" class="py-14 lg:py-20 bg-[#EFE1BE]/75 border-y border-card-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Complete Assortments</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Popular Magic Boxes</h2>
+          </div>
+          <p class="text-sm text-cocoa-700 max-w-sm">Curated combos pairing crispy snacks, meals, fresh sweets, and
+            chilled beverages.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Featured 1 -->
+          <article
+            class="group bg-cream-100 hover:bg-[#F6EBD1] rounded-2xl border border-card-border hover:border-[#D2BA8D] transition-all duration-200 p-3.5 flex flex-col justify-between"
+            data-product-card data-name="Weekend Family Feast Box" data-price="699">
+            <div>
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-[4/3] ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Weekend Family Feast Box.webp" alt="Weekend Family Feast Box" loading="lazy" decoding="async"
+                  class="w-full h-full object-cover object-[50%_85%] transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="px-1.5 pt-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="bg-pistachio-300/80 text-cocoa-900 text-xs font-bold px-3 py-1 rounded-full">Serves
+                    6–8</span>
+                  <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-veg">
+                    <span
+                      class="inline-flex items-center justify-center w-4 h-4 rounded-[3px] border-[1.5px] border-veg bg-cream-50"><span
+                        class="w-2 h-2 rounded-full bg-veg"></span></span>
+                    Pure Veg
+                  </span>
+                </div>
+                <h3 class="font-display text-xl font-extrabold text-cocoa-900 mt-3.5">Weekend Family Feast Box</h3>
+                <ul class="mt-3 space-y-2 text-sm text-cocoa-700">
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>4 Crispy Snacks (Chips, Bhakarwadi, Sev)</span></li>
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>2 Fresh Mithai Packs (Laddoo &amp; Katli)</span></li>
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>2 Chilled Mango &amp; Masala Sodas</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mx-1.5 mt-5 pt-4 border-t border-cocoa-900/10 flex items-center justify-between gap-3">
+              <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹699</span>
+              <button type="button" data-add-to-cart data-id="weekend-feast" data-name="Weekend Family Feast Box"
+                data-price="699" data-img="Weekend Family Feast Box.webp"
+                class="bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Featured 2 -->
+          <article
+            class="group bg-cream-100 hover:bg-[#F6EBD1] rounded-2xl border border-card-border hover:border-[#D2BA8D] transition-all duration-200 p-3.5 flex flex-col justify-between"
+            data-product-card data-name="Pune Startup Sprint Box" data-price="599">
+            <div>
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-[4/3] ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Pune Startup Sprint Box.webp" alt="Pune Startup Sprint Box" loading="lazy" decoding="async"
+                  class="w-full h-full object-cover object-[50%_85%] transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="px-1.5 pt-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="bg-pistachio-300/80 text-cocoa-900 text-xs font-bold px-3 py-1 rounded-full">Serves
+                    4–5</span>
+                  <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-veg">
+                    <span
+                      class="inline-flex items-center justify-center w-4 h-4 rounded-[3px] border-[1.5px] border-veg bg-cream-50"><span
+                        class="w-2 h-2 rounded-full bg-veg"></span></span>
+                    Pure Veg
+                  </span>
+                </div>
+                <h3 class="font-display text-xl font-extrabold text-cocoa-900 mt-3.5">Pune Startup Sprint Box</h3>
+                <ul class="mt-3 space-y-2 text-sm text-cocoa-700">
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>5 Savory Packs (Makhana, Chips, Peanuts)</span></li>
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>4 Butter Cookies &amp; Energy Bites</span></li>
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>4 Chilled Cold Brew Coffee Cans</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mx-1.5 mt-5 pt-4 border-t border-cocoa-900/10 flex items-center justify-between gap-3">
+              <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹599</span>
+              <button type="button" data-add-to-cart data-id="startup-sprint" data-name="Pune Startup Sprint Box"
+                data-price="599" data-img="Pune Startup Sprint Box.webp"
+                class="bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Featured 3 (Non-Veg) -->
+          <article
+            class="group bg-cream-100 hover:bg-[#F6EBD1] rounded-2xl border border-card-border hover:border-[#D2BA8D] transition-all duration-200 p-3.5 flex flex-col justify-between"
+            data-product-card data-name="Tikka Feast Meal & Crunch Box" data-price="349">
+            <div>
+              <div class="overflow-hidden rounded-xl bg-cream-200 aspect-[4/3] ring-1 ring-inset ring-cocoa-900/10">
+                <img src="Royal Chicken Tikka Meal & Crunch Box.webp" alt="Royal Chicken Tikka Meal and Crunch Box"
+                  loading="lazy" decoding="async"
+                  class="w-full h-full object-cover object-[50%_85%] transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="px-1.5 pt-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="bg-pistachio-300/80 text-cocoa-900 text-xs font-bold px-3 py-1 rounded-full">1 Full Meal
+                    + Snacks</span>
+                  <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-nonveg">
+                    <span
+                      class="inline-flex items-center justify-center w-4 h-4 rounded-[3px] border-[1.5px] border-nonveg bg-cream-50"><span
+                        class="w-2 h-2 rounded-full bg-nonveg"></span></span>
+                    Non-Veg
+                  </span>
+                </div>
+                <h3 class="font-display text-xl font-extrabold text-cocoa-900 mt-3.5">Tikka Feast Meal &amp; Crunch Box
+                </h3>
+                <ul class="mt-3 space-y-2 text-sm text-cocoa-700">
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>Charcoal Chicken Tikka, Rice &amp; Paratha</span></li>
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>2 Crispy Side Snacks + Mint Chutney</span></li>
+                  <li class="flex items-start gap-2"><span
+                      class="material-symbols-outlined text-[17px] text-cocoa-500 mt-0.5 shrink-0"
+                      aria-hidden="true">check</span><span>1 Gulab Jamun + 1 Masala Chaas</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mx-1.5 mt-5 pt-4 border-t border-cocoa-900/10 flex items-center justify-between gap-3">
+              <span class="font-display text-2xl font-extrabold text-cocoa-900 tabular-nums">₹349</span>
+              <button type="button" data-add-to-cart data-id="tikka-feast" data-name="Tikka Feast Meal & Crunch Box"
+                data-price="349" data-img="Royal Chicken Tikka Meal & Crunch Box.webp"
+                class="bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INTERACTIVE "BUILD YOUR MAGIC BOX" BUILDER -->
+    <section id="build-your-box" class="py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-card rounded-[24px] border border-card-border p-5 sm:p-8 lg:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+            <!-- Left Column: Controls & Quick Picker -->
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Custom Box Builder</p>
+                <h2
+                  class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+                  Build Your Magic Box
+                </h2>
+                <p class="text-sm sm:text-base text-cocoa-700 mt-1.5 max-w-md">
+                  Pick your box size, choose dietary preference, and tap snacks to fill your tray live.
+                </p>
+              </div>
+
+              <!-- Step 1: Size -->
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-cocoa-700/80 mb-2.5">1. Pick Box Size</p>
+                <div class="grid grid-cols-3 gap-2.5">
+                  <button type="button" data-size-btn data-label="Mini Box" data-price="199" data-slots="4"
+                    class="builder-size-btn border border-card-border bg-cream-100 hover:border-cocoa-900/35 text-cocoa-900 rounded-xl p-3 text-left transition-all">
+                    <span class="block font-display font-bold text-sm">Mini</span>
+                    <span class="block text-xs text-cocoa-700/80 mt-0.5">4 items • ₹199</span>
+                  </button>
+                  <button type="button" data-size-btn data-label="Classic Box" data-price="349" data-slots="6"
+                    class="builder-size-btn border-2 border-saffron-500 bg-cream-50 text-cocoa-900 rounded-xl p-3 text-left transition-all">
+                    <span class="block font-display font-bold text-sm">Classic</span>
+                    <span class="block text-xs text-saffron-600 font-semibold mt-0.5">6 items • ₹349</span>
+                  </button>
+                  <button type="button" data-size-btn data-label="Jumbo Box" data-price="499" data-slots="8"
+                    class="builder-size-btn border border-card-border bg-cream-100 hover:border-cocoa-900/35 text-cocoa-900 rounded-xl p-3 text-left transition-all">
+                    <span class="block font-display font-bold text-sm">Jumbo</span>
+                    <span class="block text-xs text-cocoa-700/80 mt-0.5">8 items • ₹499</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 2: Diet -->
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-cocoa-700/80 mb-2.5">2. Food Preference</p>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" data-diet-btn="Pure Veg"
+                    class="builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border-2 border-veg bg-veg/10 text-veg transition-all">
+                    <span class="w-2 h-2 rounded-full bg-veg"></span> Pure Veg
+                  </button>
+                  <button type="button" data-diet-btn="Non-Veg"
+                    class="builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border border-card-border bg-cream-100 text-cocoa-700 hover:border-cocoa-900/35 transition-all">
+                    <span class="w-2 h-2 rounded-full bg-nonveg"></span> Non-Veg
+                  </button>
+                  <button type="button" data-diet-btn="Mixed"
+                    class="builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border border-card-border bg-cream-100 text-cocoa-700 hover:border-cocoa-900/35 transition-all">
+                    Mixed
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 3: Tap to Add Items -->
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-cocoa-700/80 mb-2.5">3. Tap Items to Fill Your
+                  Tray</p>
+                <div id="builder-catalog" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                  <!-- Populated via JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Recessed Live Interactive Tray -->
+            <div
+              class="lg:col-span-6 bg-cream-100 rounded-2xl border border-card-border p-5 sm:p-6 flex flex-col gap-5">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h3 id="tray-title" class="font-display text-lg font-extrabold text-cocoa-900">Your Classic Box Tray
+                  </h3>
+                  <p id="tray-diet-label" class="text-xs text-cocoa-700/80 font-medium mt-0.5">Preference: Pure Veg</p>
+                </div>
+                <div class="flex items-center gap-2.5 shrink-0">
+                  <span id="builder-progress-label"
+                    class="text-xs font-bold bg-card border border-card-border px-3 py-1 rounded-full text-cocoa-900 tabular-nums">4
+                    / 6 filled</span>
+                  <button id="clear-tray-btn" type="button"
+                    class="text-xs font-semibold text-cocoa-500 hover:text-nonveg transition-colors">
+                    Clear
+                  </button>
+                </div>
+              </div>
+
+              <!-- Progress Bar -->
+              <div class="w-full h-2 bg-card-border/70 rounded-full overflow-hidden">
+                <div id="builder-progress-bar" class="h-full bg-saffron-500 rounded-full transition-all duration-300"
+                  style="width: 66.6%;"></div>
+              </div>
+
+              <!-- Dynamic Slot Grid -->
+              <div id="builder-tray-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                <!-- Rendered dynamically by JS -->
+              </div>
+
+              <!-- Tray Footer -->
+              <div class="pt-4 border-t border-cocoa-900/10 flex flex-col gap-3.5">
+                <div class="flex items-baseline justify-between">
+                  <div>
+                    <span class="text-sm font-semibold text-cocoa-900">Live Box Total</span>
+                    <span class="block text-xs text-cocoa-700/80">Includes tamper-proof kraft packaging</span>
+                  </div>
+                  <span id="builder-live-total"
+                    class="font-display text-3xl font-extrabold text-cocoa-900 tabular-nums">₹349</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <button id="add-custom-box-btn" type="button"
+                    class="w-full bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold py-3 px-4 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                    Add Custom Box to Cart
+                  </button>
+                  <button id="whatsapp-custom-box-btn" type="button"
+                    class="w-full inline-flex items-center justify-center gap-1.5 bg-transparent hover:bg-card border border-cocoa-900/25 hover:border-cocoa-900 text-cocoa-900 text-sm font-semibold py-3 px-4 rounded-xl transition-all">
+                    <span class="w-2 h-2 rounded-full bg-[#25D366]"></span>
+                    <span>Order on WhatsApp</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CORPORATE & BULK ORDERS (HIGH-CONTRAST ANCHOR) -->
+    <section id="corporate-bulk" class="bg-cocoa-900 text-cream-100 py-16 lg:py-24 border-y border-cocoa-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column -->
+          <div class="lg:col-span-6 flex flex-col items-start">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-pistachio-300">
+              Corporate, Events &amp; Bulk Desk
+            </p>
+            <h2
+              class="mt-3 font-display text-3xl sm:text-[2.625rem] font-extrabold leading-[1.06] tracking-[-0.025em] text-cream-50 text-balance">
+              Snack Boxes for Every Pune Office &amp; Celebration
+            </h2>
+            <p class="mt-4 text-base text-cream-200/80 max-w-lg leading-relaxed">
+              From Hinjewadi townhalls and client meetings to weddings and college fests — custom-branded kraft sleeves,
+              scheduled Pune delivery, and clean GST invoicing.
+            </p>
+
+            <!-- Refined Use-Case Tags -->
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span
+                class="bg-[#3A190A] border border-cream-200/15 text-cream-100/90 text-xs font-medium px-3 py-1.5 rounded-full">Offices
+                &amp; Meetings</span>
+              <span
+                class="bg-[#3A190A] border border-cream-200/15 text-cream-100/90 text-xs font-medium px-3 py-1.5 rounded-full">Employee
+                Events</span>
+              <span
+                class="bg-[#3A190A] border border-cream-200/15 text-cream-100/90 text-xs font-medium px-3 py-1.5 rounded-full">Birthdays</span>
+              <span
+                class="bg-[#3A190A] border border-cream-200/15 text-cream-100/90 text-xs font-medium px-3 py-1.5 rounded-full">Weddings</span>
+              <span
+                class="bg-[#3A190A] border border-cream-200/15 text-cream-100/90 text-xs font-medium px-3 py-1.5 rounded-full">Diwali
+                &amp; Festivals</span>
+              <span
+                class="bg-[#3A190A] border border-cream-200/15 text-cream-100/90 text-xs font-medium px-3 py-1.5 rounded-full">Schools
+                &amp; Exhibitions</span>
+            </div>
+
+            <!-- CTAs -->
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <button type="button" data-open-bulk-modal
+                class="inline-flex items-center gap-2 bg-saffron-500 hover:bg-saffron-600 text-white text-[0.9375rem] font-semibold px-6 py-3.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+                <span>Request Bulk Quote</span>
+                <span class="material-symbols-outlined text-[1.125rem]" aria-hidden="true">arrow_forward</span>
+              </button>
+              <a href="https://wa.me/919823045120?text=Hello%20Magic%20Box%20Bulk%20Desk%2C%20I%20need%20a%20corporate%2Fevent%20quote%20for%20snack%20boxes%20in%20Pune."
+                target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 bg-transparent hover:bg-[#3A190A] border border-cream-200/25 hover:border-cream-200/50 text-cream-50 text-[0.9375rem] font-semibold px-5 py-3.5 rounded-xl transition-all">
+                <span class="w-2 h-2 rounded-full bg-[#25D366]"></span>
+                <span>WhatsApp Bulk Desk</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Warm Dark-Elevated Bulk Tier Cards -->
+          <div class="lg:col-span-6 flex flex-col gap-4">
+            <button type="button" data-open-bulk-modal
+              class="group w-full text-left bg-[#3A190A] hover:bg-[#451E0D] border border-cream-200/15 hover:border-pistachio-300/40 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row gap-4 items-center transition-all duration-200">
+              <div
+                class="w-full sm:w-36 aspect-[4/3] sm:aspect-square overflow-hidden rounded-xl bg-cocoa-950 shrink-0 ring-1 ring-inset ring-cream-100/10">
+                <img src="Executive Meeting Snack Box.webp" alt="Executive Meeting Snack Box" loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-[50%_85%] transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex flex-col justify-between w-full gap-2.5 px-1 sm:px-0">
+                <div>
+                  <span class="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-pistachio-300">Corporate
+                    Classic</span>
+                  <h3
+                    class="font-display text-xl font-extrabold text-cream-50 mt-0.5 group-hover:text-pistachio-300 transition-colors">
+                    Executive Meeting Box</h3>
+                  <p class="text-sm text-cream-200/75 mt-1 leading-snug">Roasted cashews, baked mathri, makhana, tea
+                    biscuits &amp; cold brew with custom company logo sleeve.</p>
+                </div>
+                <div class="pt-2.5 border-t border-cream-200/10 flex items-center justify-between gap-2">
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-display text-lg font-extrabold text-cream-50 tabular-nums">₹149<span
+                        class="text-xs font-medium text-cream-200/70">/box</span></span>
+                    <span class="text-xs text-cream-200/60">• Min. 25 Boxes</span>
+                  </div>
+                  <span
+                    class="text-xs font-semibold text-pistachio-300 inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+                    Quote <span class="material-symbols-outlined text-[0.9375rem]"
+                      aria-hidden="true">arrow_forward</span>
+                  </span>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" data-open-bulk-modal
+              class="group w-full text-left bg-[#3A190A] hover:bg-[#451E0D] border border-cream-200/15 hover:border-pistachio-300/40 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row gap-4 items-center transition-all duration-200">
+              <div
+                class="w-full sm:w-36 aspect-[4/3] sm:aspect-square overflow-hidden rounded-xl bg-cocoa-950 shrink-0 ring-1 ring-inset ring-cream-100/10">
+                <img src="Celebration & Event Hamper.webp" alt="Celebration and Event Hamper" loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-[50%_85%] transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex flex-col justify-between w-full gap-2.5 px-1 sm:px-0">
+                <div>
+                  <span class="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-pistachio-300">Festive &amp;
+                    Events</span>
+                  <h3
+                    class="font-display text-xl font-extrabold text-cream-50 mt-0.5 group-hover:text-pistachio-300 transition-colors">
+                    Celebration Gift Hamper</h3>
+                  <p class="text-sm text-cream-200/75 mt-1 leading-snug">Kaju katli, laddoo, dry fruits, savory packs
+                    &amp; mango drink with ribbon sleeve and greeting note.</p>
+                </div>
+                <div class="pt-2.5 border-t border-cream-200/10 flex items-center justify-between gap-2">
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-display text-lg font-extrabold text-cream-50 tabular-nums">₹299<span
+                        class="text-xs font-medium text-cream-200/70">/box</span></span>
+                    <span class="text-xs text-cream-200/60">• Min. 25 Boxes</span>
+                  </div>
+                  <span
+                    class="text-xs font-semibold text-pistachio-300 inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+                    Quote <span class="material-symbols-outlined text-[0.9375rem]"
+                      aria-hidden="true">arrow_forward</span>
+                  </span>
+                </div>
+              </div>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TODAY'S OFFERS & WHY MAGIC BOX -->
+    <section id="offers" class="py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Today's Offers -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Active Deals</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Today&#39;s Offers</h2>
+          </div>
+          <p class="text-sm text-cocoa-700">Tap any code to apply it straight to your cart.</p>
+        </div>
+
+        <!-- Tactile Warm Coupon Tickets -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-16 lg:mb-20">
+          <!-- Ticket 1: Pistachio -->
+          <div
+            class="bg-pistachio-300 text-cocoa-900 rounded-2xl border border-cocoa-900/15 flex flex-col sm:flex-row items-stretch overflow-hidden">
+            <div class="p-6 flex-1 flex flex-col justify-center">
+              <span class="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-cocoa-700">First Custom
+                Box</span>
+              <h3 class="font-display text-2xl font-extrabold text-cocoa-900 mt-1">Flat 15% OFF</h3>
+              <p class="text-sm text-cocoa-700 mt-1.5 leading-snug">Valid on any Build Your Magic Box order across Pune
+                &amp; PCMC.</p>
+            </div>
+            <div
+              class="sm:coupon-divider border-t sm:border-t-0 border-dashed border-cocoa-900/25 p-5 sm:w-44 bg-pistachio-400/40 flex sm:flex-col items-center justify-between sm:justify-center gap-3 text-center">
+              <span
+                class="font-mono text-sm font-bold tracking-wider bg-cream-100/90 text-cocoa-900 px-3 py-1.5 rounded-lg border border-cocoa-900/15">MAGIC15</span>
+              <button type="button" data-apply-coupon="MAGIC15"
+                class="w-auto sm:w-full bg-cocoa-900 hover:bg-cocoa-950 text-cream-50 text-xs font-bold px-4 py-2.5 rounded-xl transition-colors active:scale-[0.98]">
+                Apply Code
+              </button>
+            </div>
+          </div>
+
+          <!-- Ticket 2: Warm Apricot -->
+          <div
+            class="bg-[#F6DEC0] text-cocoa-900 rounded-2xl border border-[#DFBE95] flex flex-col sm:flex-row items-stretch overflow-hidden">
+            <div class="p-6 flex-1 flex flex-col justify-center">
+              <span class="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-saffron-600">Pune Delivery
+                Deal</span>
+              <h3 class="font-display text-2xl font-extrabold text-cocoa-900 mt-1">Free Same-Day Delivery</h3>
+              <p class="text-sm text-cocoa-700 mt-1.5 leading-snug">Zero delivery fee on cart totals ₹499 or above.</p>
+            </div>
+            <div
+              class="sm:coupon-divider border-t sm:border-t-0 border-dashed border-saffron-600/25 p-5 sm:w-44 bg-[#ECC99E]/45 flex sm:flex-col items-center justify-between sm:justify-center gap-3 text-center">
+              <span
+                class="font-mono text-sm font-bold tracking-wider bg-cream-100/90 text-saffron-600 px-3 py-1.5 rounded-lg border border-saffron-600/20">PUNEFREE</span>
+              <button type="button" data-apply-coupon="PUNEFREE"
+                class="w-auto sm:w-full bg-saffron-500 hover:bg-saffron-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-btn transition-colors active:scale-[0.98]">
+                Apply Code
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Why Magic Box -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Built for Trust</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Why Pune Orders From Magic Box</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div
+            class="bg-card hover:bg-card-hover rounded-2xl border border-card-border p-6 transition-colors duration-200">
+            <div
+              class="w-11 h-11 rounded-xl bg-cream-100 border border-card-border text-saffron-600 inline-flex items-center justify-center mb-4">
+              <span class="material-symbols-outlined text-[1.375rem]" aria-hidden="true">verified_user</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-cocoa-900">Tamper-Sealed Hygiene</h3>
+            <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">FSSAI-certified packing station with sealed snack
+              pouches and food-grade trays.</p>
+          </div>
+
+          <div
+            class="bg-card hover:bg-card-hover rounded-2xl border border-card-border p-6 transition-colors duration-200">
+            <div
+              class="w-11 h-11 rounded-xl bg-cream-100 border border-card-border text-saffron-600 inline-flex items-center justify-center mb-4">
+              <span class="material-symbols-outlined text-[1.375rem]" aria-hidden="true">schedule</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-cocoa-900">On-Time Pune Slots</h3>
+            <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">Pick morning, 4 PM tea-time, or evening slots
+              across Pune &amp; PCMC—or self-pickup.</p>
+          </div>
+
+          <div
+            class="bg-card hover:bg-card-hover rounded-2xl border border-card-border p-6 transition-colors duration-200">
+            <div
+              class="w-11 h-11 rounded-xl bg-cream-100 border border-card-border text-saffron-600 inline-flex items-center justify-center mb-4">
+              <span class="material-symbols-outlined text-[1.375rem]" aria-hidden="true">receipt_long</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-cocoa-900">Clean GST Billing</h3>
+            <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">Transparent per-box corporate slabs starting at 25
+              boxes with instant GST invoices.</p>
+          </div>
+
+          <div
+            class="bg-card hover:bg-card-hover rounded-2xl border border-card-border p-6 transition-colors duration-200">
+            <div
+              class="w-11 h-11 rounded-xl bg-cream-100 border border-card-border text-saffron-600 inline-flex items-center justify-center mb-4">
+              <span class="material-symbols-outlined text-[1.375rem]" aria-hidden="true">support_agent</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-cocoa-900">Direct WhatsApp Desk</h3>
+            <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">Speak directly with our Baner team for custom
+              menus, quick reorders, or urgent changes.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 10. REVIEWS & REAL GALLERY -->
+    <section class="py-14 lg:py-20 bg-[#EFE1BE]/75 border-y border-card-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Social Proof</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Loved Across Pune</h2>
+          </div>
+          <p class="text-sm text-cocoa-700 max-w-sm">Verified orders from Baner, Kothrud, and Hinjewadi teams.</p>
+        </div>
+
+        <!-- 3 Review Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+          <figure class="bg-cream-100 rounded-2xl border border-card-border p-6 flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center gap-0.5 text-saffron-500 mb-3.5" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+              </div>
+              <blockquote class="text-[0.9375rem] text-cocoa-900 leading-relaxed">
+                &ldquo;Ordered 40 Office Tea-Time Boxes for our Baner studio. Everything arrived crisp, neatly labeled,
+                and right on the 4 PM slot.&rdquo;
+              </blockquote>
+            </div>
+            <figcaption class="pt-4 border-t border-cocoa-900/10 flex items-center gap-3">
+              <div
+                class="w-9 h-9 rounded-full bg-pistachio-300 text-cocoa-900 font-display font-bold text-sm inline-flex items-center justify-center shrink-0">
+                RK</div>
+              <div>
+                <p class="font-display text-sm font-bold text-cocoa-900">Rohan Kulkarni</p>
+                <p class="text-xs text-cocoa-700/80">Baner • Office Tea-Time Snack Box</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="bg-cream-100 rounded-2xl border border-card-border p-6 flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center gap-0.5 text-saffron-500 mb-3.5" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+              </div>
+              <blockquote class="text-[0.9375rem] text-cocoa-900 leading-relaxed">
+                &ldquo;Build Your Magic Box is a lifesaver during exam week! Love pairing masala chips and sev with
+                chilled iced coffee.&rdquo;
+              </blockquote>
+            </div>
+            <figcaption class="pt-4 border-t border-cocoa-900/10 flex items-center gap-3">
+              <div
+                class="w-9 h-9 rounded-full bg-[#F6DEC0] border border-[#DFBE95] text-cocoa-900 font-display font-bold text-sm inline-flex items-center justify-center shrink-0">
+                AD</div>
+              <div>
+                <p class="font-display text-sm font-bold text-cocoa-900">Ananya Deshmukh</p>
+                <p class="text-xs text-cocoa-700/80">Kothrud • Student Study Fuel Box</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="bg-cream-100 rounded-2xl border border-card-border p-6 flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center gap-0.5 text-saffron-500 mb-3.5" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-filled text-[1.125rem]" aria-hidden="true">star</span>
+              </div>
+              <blockquote class="text-[0.9375rem] text-cocoa-900 leading-relaxed">
+                &ldquo;Our Hinjewadi Phase 2 team loved the Classic Mithai &amp; Munch Boxes for Diwali. Zero soggy
+                snacks and super clean packaging.&rdquo;
+              </blockquote>
+            </div>
+            <figcaption class="pt-4 border-t border-cocoa-900/10 flex items-center gap-3">
+              <div
+                class="w-9 h-9 rounded-full bg-cocoa-900 text-cream-100 font-display font-bold text-sm inline-flex items-center justify-center shrink-0">
+                SJ</div>
+              <div>
+                <p class="font-display text-sm font-bold text-cocoa-900">Siddharth Joshi</p>
+                <p class="text-xs text-cocoa-700/80">Hinjewadi • Corporate Bulk Order</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 4-Photo Visual Gallery -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <figure
+            class="overflow-hidden rounded-2xl border border-card-border bg-cream-200 ring-1 ring-inset ring-cocoa-900/5 group">
+            <img src="Unboxing a fresh MAGIC BOX parcel.webp" alt="Unboxing a fresh MAGIC BOX parcel" loading="lazy"
+              decoding="async"
+              class="w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105">
+          </figure>
+          <figure
+            class="overflow-hidden rounded-2xl border border-card-border bg-cream-200 ring-1 ring-inset ring-cocoa-900/5 group">
+            <img src="MAGIC BOX snack boxes on a Pune office table.webp"
+              alt="MAGIC BOX snack boxes on a Pune office table" loading="lazy" decoding="async"
+              class="w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105">
+          </figure>
+          <figure
+            class="overflow-hidden rounded-2xl border border-card-border bg-cream-200 ring-1 ring-inset ring-cocoa-900/5 group">
+            <img src="Crunchy Masala Party Pack close-up.webp" alt="Crunchy Masala Party Pack close-up" loading="lazy"
+              decoding="async"
+              class="w-full aspect-square object-cover object-[50%_80%] transition-transform duration-300 group-hover:scale-105">
+          </figure>
+          <figure
+            class="overflow-hidden rounded-2xl border border-card-border bg-cream-200 ring-1 ring-inset ring-cocoa-900/5 group">
+            <img src="Mithai and Munch festive packaging.webp" alt="Mithai and Munch festive packaging" loading="lazy"
+              decoding="async"
+              class="w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ & FINAL CTA -->
+    <section id="faq" class="py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 2-Column Editorial FAQ -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 lg:mb-20">
+          <!-- Left Sticky Intro -->
+          <div class="lg:col-span-4 lg:sticky lg:top-24">
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-saffron-600 mb-1.5">Quick Answers</p>
+            <h2
+              class="font-display text-3xl sm:text-[2.375rem] font-extrabold tracking-[-0.025em] text-cocoa-900 leading-tight">
+              Frequently Asked Questions
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-cocoa-700 leading-relaxed">
+              Everything you need to know about Pune delivery slots, custom trays, payments, and bulk orders.
+            </p>
+            <div class="mt-6 pt-5 border-t border-cocoa-900/10">
+              <p class="text-xs font-semibold text-cocoa-700/80 mb-2">Have a custom menu or urgent slot request?</p>
+              <a href="https://wa.me/919823045120?text=Hello%20Magic%20Box%2C%20I%20have%20a%20quick%20question%20before%20ordering."
+                target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-bold text-cocoa-900 hover:text-saffron-600 transition-colors">
+                <span class="w-2 h-2 rounded-full bg-[#25D366]"></span>
+                <span>Ask our Baner team on WhatsApp</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Warm Almond Accordion -->
+          <div class="lg:col-span-8 space-y-3">
+            <details
+              class="group bg-card open:bg-card-hover border border-card-border hover:border-cocoa-900/25 rounded-2xl p-5 transition-colors duration-200"
+              open>
+              <summary
+                class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base sm:text-lg font-bold text-cocoa-900">
+                <span>Which Pune delivery zones and time slots do you cover?</span>
+                <span
+                  class="w-8 h-8 rounded-full bg-cream-100 border border-card-border inline-flex items-center justify-center shrink-0">
+                  <span
+                    class="faq-chevron material-symbols-outlined text-[1.25rem] text-cocoa-900 transition-transform duration-200"
+                    aria-hidden="true">expand_more</span>
+                </span>
+              </summary>
+              <p
+                class="mt-3.5 pt-3.5 border-t border-cocoa-900/10 text-sm sm:text-[0.9375rem] text-cocoa-700 leading-relaxed">
+                We deliver across Pune &amp; PCMC — including Baner, Balewadi, Kothrud, Hinjewadi, Wakad, Aundh,
+                Koregaon Park, Viman Nagar, and Camp — with same-day morning (10 AM–1 PM), tea-time (3 PM–6 PM), and
+                evening (6 PM–9 PM) slots.
+              </p>
+            </details>
+
+            <details
+              class="group bg-card open:bg-card-hover border border-card-border hover:border-cocoa-900/25 rounded-2xl p-5 transition-colors duration-200">
+              <summary
+                class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base sm:text-lg font-bold text-cocoa-900">
+                <span>Is there a minimum order for &ldquo;Build Your Magic Box&rdquo;?</span>
+                <span
+                  class="w-8 h-8 rounded-full bg-cream-100 border border-card-border inline-flex items-center justify-center shrink-0">
+                  <span
+                    class="faq-chevron material-symbols-outlined text-[1.25rem] text-cocoa-900 transition-transform duration-200"
+                    aria-hidden="true">expand_more</span>
+                </span>
+              </summary>
+              <p
+                class="mt-3.5 pt-3.5 border-t border-cocoa-900/10 text-sm sm:text-[0.9375rem] text-cocoa-700 leading-relaxed">
+                No minimum for individual orders. Customize even a single Magic Box starting at ₹199 (4 items), ₹349 (6
+                items), or ₹499 (8 items).
+              </p>
+            </details>
+
+            <details
+              class="group bg-card open:bg-card-hover border border-card-border hover:border-cocoa-900/25 rounded-2xl p-5 transition-colors duration-200">
+              <summary
+                class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base sm:text-lg font-bold text-cocoa-900">
+                <span>What online payment methods do you accept?</span>
+                <span
+                  class="w-8 h-8 rounded-full bg-cream-100 border border-card-border inline-flex items-center justify-center shrink-0">
+                  <span
+                    class="faq-chevron material-symbols-outlined text-[1.25rem] text-cocoa-900 transition-transform duration-200"
+                    aria-hidden="true">expand_more</span>
+                </span>
+              </summary>
+              <p
+                class="mt-3.5 pt-3.5 border-t border-cocoa-900/10 text-sm sm:text-[0.9375rem] text-cocoa-700 leading-relaxed">
+                We accept UPI (GPay, PhonePe, Paytm), credit/debit cards, and netbanking securely via Razorpay, plus
+                NEFT/RTGS with GST invoices for corporate bulk orders.
+              </p>
+            </details>
+
+            <details
+              class="group bg-card open:bg-card-hover border border-card-border hover:border-cocoa-900/25 rounded-2xl p-5 transition-colors duration-200">
+              <summary
+                class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base sm:text-lg font-bold text-cocoa-900">
+                <span>How quickly can I get a corporate or event bulk quote?</span>
+                <span
+                  class="w-8 h-8 rounded-full bg-cream-100 border border-card-border inline-flex items-center justify-center shrink-0">
+                  <span
+                    class="faq-chevron material-symbols-outlined text-[1.25rem] text-cocoa-900 transition-transform duration-200"
+                    aria-hidden="true">expand_more</span>
+                </span>
+              </summary>
+              <p
+                class="mt-3.5 pt-3.5 border-t border-cocoa-900/10 text-sm sm:text-[0.9375rem] text-cocoa-700 leading-relaxed">
+                Quotes for 25+ boxes are shared within 30 minutes via our Bulk Desk — including custom branded sleeves
+                and tasting sample options.
+              </p>
+            </details>
+
+            <details
+              class="group bg-card open:bg-card-hover border border-card-border hover:border-cocoa-900/25 rounded-2xl p-5 transition-colors duration-200">
+              <summary
+                class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base sm:text-lg font-bold text-cocoa-900">
+                <span>What is your cancellation and refund policy?</span>
+                <span
+                  class="w-8 h-8 rounded-full bg-cream-100 border border-card-border inline-flex items-center justify-center shrink-0">
+                  <span
+                    class="faq-chevron material-symbols-outlined text-[1.25rem] text-cocoa-900 transition-transform duration-200"
+                    aria-hidden="true">expand_more</span>
+                </span>
+              </summary>
+              <p
+                class="mt-3.5 pt-3.5 border-t border-cocoa-900/10 text-sm sm:text-[0.9375rem] text-cocoa-700 leading-relaxed">
+                Retail orders can be rescheduled or cancelled for a full refund up to 4 hours before your chosen
+                delivery slot. Bulk orders require 24 hours&#39; notice.
+              </p>
+            </details>
+          </div>
+        </div>
+
+        <!-- Final CTA Banner -->
+        <div
+          class="bg-saffron-500 border border-saffron-600/30 text-cream-50 rounded-[24px] px-6 py-12 sm:px-12 sm:py-14 text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.16em] text-cream-100/85 mb-2.5">
+            Same-Day Pune Delivery
+          </p>
+          <h2
+            class="font-display text-3xl sm:text-[2.75rem] font-extrabold tracking-[-0.03em] leading-[1.06] text-cream-50 text-balance">
+            Ready to Pack a Little Magic?
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-cream-100/90 max-w-xl mx-auto">
+            Order a Pune best seller, customize your own tray, or message our team for instant bulk pricing.
+          </p>
+
+          <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+            <a href="#best-sellers"
+              class="inline-flex items-center justify-center gap-2 bg-cocoa-900 hover:bg-cocoa-950 text-cream-50 text-[0.9375rem] font-bold px-7 py-3.5 rounded-xl transition-all active:scale-[0.98]">
+              <span>Order Now</span>
+              <span class="material-symbols-outlined text-[1.125rem]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="#build-your-box"
+              class="inline-flex items-center justify-center bg-cream-100 hover:bg-cream-50 text-cocoa-900 text-[0.9375rem] font-bold px-6 py-3.5 rounded-xl transition-all active:scale-[0.98]">
+              Build Your Magic Box
+            </a>
+          </div>
+
+          <p class="mt-5 text-sm text-cream-100/90">
+            Prefer ordering via chat?
+            <a href="https://wa.me/919823045120?text=Hello%20Magic%20Box%2C%20I%20would%20like%20to%20order%20from%20your%20menu."
+              target="_blank" rel="noopener noreferrer"
+              class="font-bold text-cream-50 underline decoration-cream-100/60 underline-offset-4 hover:decoration-cream-50 ml-1">
+              Message us on WhatsApp →
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer class="bg-cocoa-950 text-cream-200 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div>
+          <a href="#top"
+            class="inline-flex items-baseline gap-1 font-display text-2xl font-extrabold tracking-[-0.04em]">
+            <span class="text-cream-50">MAGIC</span>
+            <span class="text-saffron-500">BOX</span>
+          </a>
+          <p class="text-sm font-semibold text-pistachio-300 mt-1">Every Box A Little Magic</p>
+          <p class="text-sm text-cream-200/75 mt-3 leading-relaxed">
+            Shop 14, Lane 7, Baner Road, Pune, Maharashtra 411045<br>
+            Open Daily: 9:00 AM – 10:00 PM
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-display text-sm font-bold uppercase tracking-wider text-cream-50 mb-3">Shop</h3>
+          <ul class="space-y-2.5 text-sm text-cream-200/75">
+            <li><a href="#best-sellers" class="hover:text-pistachio-300 transition-colors">Snack Boxes</a></li>
+            <li><a href="#featured-boxes" class="hover:text-pistachio-300 transition-colors">Meal Boxes</a></li>
+            <li><a href="#categories" class="hover:text-pistachio-300 transition-colors">Individual Snacks &amp;
+                Sweets</a></li>
+            <li><a href="#build-your-box" class="hover:text-pistachio-300 transition-colors">Build Your Magic Box</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display text-sm font-bold uppercase tracking-wider text-cream-50 mb-3">Orders &amp; Support
+          </h3>
+          <ul class="space-y-2.5 text-sm text-cream-200/75">
+            <li><button type="button" data-open-bulk-modal class="hover:text-pistachio-300 transition-colors">Corporate
+                &amp; Bulk Orders</button></li>
+            <li><a href="#offers" class="hover:text-pistachio-300 transition-colors">Offers &amp; Coupons</a></li>
+            <li><a href="#faq" class="hover:text-pistachio-300 transition-colors">Delivery Slots &amp; FAQ</a></li>
+            <li><a href="https://wa.me/919823045120" target="_blank" rel="noopener noreferrer"
+                class="hover:text-pistachio-300 transition-colors">Track Order on WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display text-sm font-bold uppercase tracking-wider text-cream-50 mb-3">Policies &amp; Contact
+          </h3>
+          <ul class="space-y-2.5 text-sm text-cream-200/75">
+            <li><a href="#faq" class="hover:text-pistachio-300 transition-colors">Privacy Policy</a></li>
+            <li><a href="#faq" class="hover:text-pistachio-300 transition-colors">Terms &amp; Conditions</a></li>
+            <li><a href="#faq" class="hover:text-pistachio-300 transition-colors">Refund &amp; Cancellation</a></li>
+            <li><a href="#faq" class="hover:text-pistachio-300 transition-colors">Delivery Policy</a></li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10 text-sm text-pistachio-300 space-y-1">
+            <p>WhatsApp / Call: +91 98230 45120</p>
+            <p>hello@magicboxpune.in</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-cream-200/60">
+        <p>© 2026 MAGIC BOX Pune. All rights reserved.</p>
+        <p>FSSAI Certified Kitchen • Proudly Packed in Pune</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PERSISTENT MOBILE BOTTOM BAR (SOW REQUIREMENT) -->
+  <div
+    class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-cream-100/95 backdrop-blur-md border-t border-card-border px-3 py-2.5 shadow-[0_-6px_20px_rgba(43,17,5,0.08)]">
+    <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+      <a href="#build-your-box"
+        class="inline-flex items-center justify-center gap-1.5 bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-bold py-2.5 rounded-xl transition-colors">
+        <span class="material-symbols-outlined text-[1.125rem]" aria-hidden="true">tune</span>
+        <span>Build Your Box</span>
+      </a>
+      <a href="https://wa.me/919823045120?text=Hello%20Magic%20Box%2C%20I%20want%20to%20order%20a%20snack%20box%20in%20Pune."
+        target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-1.5 bg-cocoa-900 hover:bg-cocoa-950 text-cream-50 text-sm font-bold py-2.5 rounded-xl transition-colors">
+        <span class="w-2 h-2 rounded-full bg-[#25D366]"></span>
+        <span>WhatsApp Order</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER CART DRAWER -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div id="cart-backdrop" class="absolute inset-0 bg-cocoa-950/60 backdrop-blur-sm"></div>
+    <aside
+      class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-cream-100 border-l border-card-border shadow-2xl flex flex-col">
+      <div class="px-5 py-4 bg-card border-b border-card-border flex items-center justify-between">
+        <div>
+          <h2 class="font-display text-lg font-extrabold text-cocoa-900">Your Magic Cart</h2>
+          <p id="cart-subtitle" class="text-xs text-cocoa-700/80">Pune Delivery or Baner Pickup</p>
+        </div>
+        <button id="close-cart-btn" type="button" aria-label="Close cart"
+          class="w-9 h-9 rounded-full bg-cream-100 border border-card-border hover:bg-cream-50 inline-flex items-center justify-center text-cocoa-900 transition-colors">
+          <span class="material-symbols-outlined text-[1.25rem]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Cart Items -->
+      <div id="cart-items-list" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <!-- Cart Footer -->
+      <div class="p-5 bg-card border-t border-card-border space-y-3.5">
+        <!-- Delivery Slot Selector -->
+        <div class="grid grid-cols-2 gap-2">
+          <select id="cart-fulfillment"
+            class="text-xs font-medium rounded-xl border-card-border bg-cream-100 text-cocoa-900 py-2.5 focus:border-saffron-500 focus:ring-saffron-500">
+            <option value="Pune Delivery">Pune Delivery</option>
+            <option value="Baner Pickup">Baner Store Pickup</option>
+          </select>
+          <select id="cart-slot"
+            class="text-xs font-medium rounded-xl border-card-border bg-cream-100 text-cocoa-900 py-2.5 focus:border-saffron-500 focus:ring-saffron-500">
+            <option value="Today 3 PM – 6 PM">Today • 3 PM – 6 PM</option>
+            <option value="Today 6 PM – 9 PM">Today • 6 PM – 9 PM</option>
+            <option value="Tomorrow 10 AM – 1 PM">Tomorrow • 10 AM – 1 PM</option>
+          </select>
+        </div>
+
+        <!-- Coupon Input -->
+        <div class="flex gap-2">
+          <input id="cart-coupon-input" type="text" placeholder="Coupon (MAGIC15 / PUNEFREE)"
+            class="flex-1 text-xs rounded-xl border-card-border bg-cream-100 text-cocoa-900 placeholder:text-cocoa-500 px-3 py-2.5 uppercase focus:border-saffron-500 focus:ring-saffron-500">
+          <button id="cart-coupon-apply" type="button"
+            class="bg-cocoa-900 hover:bg-cocoa-950 text-cream-50 text-xs font-bold px-4 rounded-xl transition-colors">Apply</button>
+        </div>
+
+        <!-- Totals -->
+        <div class="space-y-1.5 text-sm pt-1">
+          <div class="flex justify-between text-cocoa-700"><span>Subtotal</span><span id="cart-subtotal"
+              class="tabular-nums font-semibold text-cocoa-900">₹0</span></div>
+          <div id="cart-discount-row" class="hidden justify-between text-veg font-semibold"><span
+              id="cart-discount-label">Coupon</span><span id="cart-discount" class="tabular-nums">-₹0</span></div>
+          <div class="flex justify-between text-cocoa-700"><span>Delivery Estimate</span><span id="cart-delivery"
+              class="tabular-nums font-semibold text-cocoa-900">₹40</span></div>
+          <div
+            class="flex justify-between font-display text-lg font-extrabold text-cocoa-900 pt-2.5 border-t border-cocoa-900/10">
+            <span>Total</span>
+            <span id="cart-total" class="tabular-nums">₹0</span>
+          </div>
+        </div>
+
+        <button id="cart-whatsapp-checkout" type="button"
+          class="w-full inline-flex items-center justify-center gap-2 bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-bold py-3.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+          <span>Confirm &amp; Order on WhatsApp</span>
+          <span class="material-symbols-outlined text-[1.125rem]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- QUICK SEARCH MODAL -->
+  <div id="search-modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Search Products">
+    <div id="search-backdrop" class="absolute inset-0 bg-cocoa-950/60 backdrop-blur-sm"></div>
+    <div class="relative max-w-lg mx-auto mt-16 sm:mt-24 px-4">
+      <div class="bg-cream-100 rounded-2xl border border-card-border shadow-2xl overflow-hidden">
+        <div class="flex items-center gap-3 px-4 py-3.5 bg-card border-b border-card-border">
+          <span class="material-symbols-outlined text-cocoa-700" aria-hidden="true">search</span>
+          <input id="search-input" type="text" placeholder="Search snack boxes, mithai, chicken tikka, study fuel..."
+            class="w-full border-0 bg-transparent focus:ring-0 text-sm text-cocoa-900 placeholder:text-cocoa-500">
+          <button id="close-search-btn" type="button"
+            class="text-[0.6875rem] font-bold text-cocoa-700 hover:text-cocoa-900 bg-cream-100 border border-card-border rounded-md px-2 py-1 transition-colors">ESC</button>
+        </div>
+        <div id="search-results" class="max-h-72 overflow-y-auto p-2 space-y-1"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CORPORATE & BULK QUOTE MODAL -->
+  <div id="bulk-modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true"
+    aria-label="Corporate & Bulk Order Quote">
+    <div id="bulk-backdrop" class="absolute inset-0 bg-cocoa-950/65 backdrop-blur-sm"></div>
+    <div class="relative max-w-xl mx-auto my-8 sm:my-12 px-4 max-h-[90vh] overflow-y-auto">
+      <div class="bg-cream-100 rounded-[24px] border border-card-border shadow-2xl p-6 sm:p-7">
+        <div class="flex items-start justify-between gap-4 pb-4 mb-5 border-b border-cocoa-900/10">
+          <div>
+            <span class="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-saffron-600">Pune Bulk Desk • Min.
+              25
+              Boxes</span>
+            <h2 class="font-display text-2xl font-extrabold text-cocoa-900 mt-0.5">Request Bulk Quote</h2>
+          </div>
+          <button id="close-bulk-btn" type="button" aria-label="Close modal"
+            class="w-9 h-9 rounded-full bg-card border border-card-border hover:bg-card-hover inline-flex items-center justify-center text-cocoa-900 transition-colors">
+            <span class="material-symbols-outlined text-[1.25rem]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="bulk-quote-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+          <div>
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Your Name *</label>
+            <input name="name" required type="text" placeholder="Rohan Kulkarni"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 placeholder:text-cocoa-500 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Company / Event Host</label>
+            <input name="company" type="text" placeholder="Acme Tech, Hinjewadi"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 placeholder:text-cocoa-500 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Phone / WhatsApp *</label>
+            <input name="phone" required type="tel" placeholder="+91 98XXX XXXXX"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 placeholder:text-cocoa-500 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Event Type</label>
+            <select name="eventType"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+              <option>Office Meeting / Townhall</option>
+              <option>Corporate Gifting / Festival</option>
+              <option>Wedding / Birthday Party</option>
+              <option>School / College / Seminar</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Number of Boxes *</label>
+            <input name="boxes" required type="number" min="25" value="50"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Budget per Box (₹)</label>
+            <select name="budget"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+              <option>₹149 – ₹199 / box</option>
+              <option>₹200 – ₹349 / box</option>
+              <option>₹350 – ₹500+ / box</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-semibold text-cocoa-700 mb-1.5">Pune Delivery Area &amp; Notes</label>
+            <input name="location" type="text" placeholder="e.g. Baner / Hinjewadi Phase 2, Pure Veg, 4 PM delivery"
+              class="w-full rounded-xl border-card-border bg-card text-sm text-cocoa-900 placeholder:text-cocoa-500 focus:bg-cream-50 focus:border-saffron-500 focus:ring-saffron-500">
+          </div>
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit"
+              class="w-full bg-saffron-500 hover:bg-saffron-600 text-white font-bold py-3.5 rounded-xl shadow-btn transition-all active:scale-[0.98]">
+              Send Quote Request via WhatsApp Desk
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast"
+    class="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 bg-cocoa-900 text-cream-50 text-sm font-semibold px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-pistachio-300"></span>
+    <span id="toast-msg">Added to cart</span>
+  </div>
+
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = '919823045120';
+
+      /* ---------- TOAST HELPER ---------- */
+      const toastEl = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-msg');
+      let toastTimer;
+      function showToast(msg) {
+        toastMsg.textContent = msg;
+        toastEl.classList.remove('opacity-0', 'translate-y-2');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('opacity-0', 'translate-y-2');
+        }, 2200);
+      }
+
+      /* ---------- MOBILE NAV ---------- */
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      menuBtn.addEventListener('click', () => {
+        const open = mobileDrawer.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!open));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      /* ---------- CART STATE & DRAWER ---------- */
+      let cart = [
+        { id: 'office-tea', name: 'Office Tea-Time Snack Box', price: 249, qty: 1, img: 'Office Tea-Time Snack Box.webp' },
+        { id: 'study-fuel', name: 'Student Study Fuel Box', price: 299, qty: 1, img: 'Student Study Fuel Box.webp' },
+      ];
+      let activeCoupon = null;
+
+      const cartDrawer = document.getElementById('cart-drawer');
+      const cartItemsList = document.getElementById('cart-items-list');
+      const headerCartCount = document.getElementById('header-cart-count');
+      const cartSubtotalEl = document.getElementById('cart-subtotal');
+      const cartDeliveryEl = document.getElementById('cart-delivery');
+      const cartTotalEl = document.getElementById('cart-total');
+      const cartDiscountRow = document.getElementById('cart-discount-row');
+      const cartDiscountLabel = document.getElementById('cart-discount-label');
+      const cartDiscountEl = document.getElementById('cart-discount');
+      const cartFulfillment = document.getElementById('cart-fulfillment');
+      const cartSlot = document.getElementById('cart-slot');
+      const cartCouponInput = document.getElementById('cart-coupon-input');
+
+      function openCart() {
+        cartDrawer.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeCart() {
+        cartDrawer.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      function renderCart() {
+        const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+        headerCartCount.textContent = String(totalItems);
+
+        if (cart.length === 0) {
+          cartItemsList.innerHTML = `
+            <div class="text-center py-12 text-cocoa-500">
+              <span class="material-symbols-outlined text-4xl mb-2">shopping_bag</span>
+              <p class="font-display font-bold text-cocoa-900">Your cart is empty</p>
+              <p class="text-xs mt-1">Add a snack box or build your own tray to start.</p>
+            </div>`;
+        } else {
+          cartItemsList.innerHTML = cart.map((item, idx) => `
+            <div class="bg-card rounded-xl border border-card-border p-3 flex items-center gap-3">
+              <img src="${item.img}" alt="${item.name}" class="w-14 h-14 rounded-lg object-cover shrink-0 bg-cream-200 ring-1 ring-inset ring-cocoa-900/10">
+              <div class="flex-1 min-w-0">
+                <p class="font-display font-bold text-sm text-cocoa-900 truncate">${item.name}</p>
+                ${item.meta ? `<p class="text-[0.6875rem] text-cocoa-700/80 truncate">${item.meta}</p>` : ''}
+                <p class="text-xs font-bold text-saffron-600 mt-0.5 tabular-nums">₹${item.price * item.qty}</p>
+              </div>
+              <div class="inline-flex items-center border border-card-border rounded-lg bg-cream-100">
+                <button type="button" data-cart-dec="${idx}" class="px-2 py-1 text-xs font-bold text-cocoa-900 hover:bg-card-hover rounded-l-lg transition-colors">−</button>
+                <span class="px-2 text-xs font-bold tabular-nums">${item.qty}</span>
+                <button type="button" data-cart-inc="${idx}" class="px-2 py-1 text-xs font-bold text-cocoa-900 hover:bg-card-hover rounded-r-lg transition-colors">+</button>
+              </div>
+            </div>
+          `).join('');
+        }
+
+        const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        let delivery = (cartFulfillment.value === 'Baner Pickup' || subtotal === 0) ? 0 : 40;
+        let discount = 0;
+
+        if (activeCoupon === 'MAGIC15' && subtotal > 0) {
+          discount = Math.round(subtotal * 0.15);
+          cartDiscountLabel.textContent = 'Coupon (MAGIC15 - 15% OFF)';
+        } else if (activeCoupon === 'PUNEFREE' && subtotal >= 499) {
+          delivery = 0;
+          cartDiscountLabel.textContent = 'Coupon (PUNEFREE)';
+        }
+
+        if (discount > 0) {
+          cartDiscountRow.classList.remove('hidden');
+          cartDiscountRow.classList.add('flex');
+          cartDiscountEl.textContent = `-₹${discount}`;
+        } else {
+          cartDiscountRow.classList.add('hidden');
+          cartDiscountRow.classList.remove('flex');
+        }
+
+        cartSubtotalEl.textContent = `₹${subtotal}`;
+        cartDeliveryEl.textContent = delivery === 0 ? 'FREE' : `₹${delivery}`;
+        cartTotalEl.textContent = `₹${Math.max(0, subtotal - discount + delivery)}`;
+      }
+
+      function addToCart(item) {
+        const existing = cart.find((c) => c.id === item.id && c.meta === item.meta);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.push({ ...item, qty: 1 });
+        }
+        renderCart();
+        showToast(`Added "${item.name}" to cart`);
+      }
+
+      document.getElementById('open-cart-btn').addEventListener('click', openCart);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCart);
+      document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+      cartFulfillment.addEventListener('change', renderCart);
+
+      cartItemsList.addEventListener('click', (e) => {
+        const inc = e.target.closest('[data-cart-inc]');
+        const dec = e.target.closest('[data-cart-dec]');
+        if (inc) {
+          cart[Number(inc.dataset.cartInc)].qty += 1;
+          renderCart();
+        } else if (dec) {
+          const i = Number(dec.dataset.cartDec);
+          cart[i].qty -= 1;
+          if (cart[i].qty <= 0) cart.splice(i, 1);
+          renderCart();
+        }
+      });
+
+      document.querySelectorAll('[data-add-to-cart]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          addToCart({
+            id: btn.dataset.id,
+            name: btn.dataset.name,
+            price: Number(btn.dataset.price),
+            img: btn.dataset.img,
+          });
+          const orig = btn.textContent;
+          btn.textContent = 'Added ✓';
+          setTimeout(() => { btn.textContent = orig; }, 900);
+        });
+      });
+
+      function applyCoupon(code) {
+        const clean = code.trim().toUpperCase();
+        if (clean === 'MAGIC15' || clean === 'PUNEFREE') {
+          activeCoupon = clean;
+          cartCouponInput.value = clean;
+          renderCart();
+          showToast(`Coupon ${clean} applied!`);
+        } else {
+          showToast('Try MAGIC15 or PUNEFREE');
+        }
+      }
+
+      document.getElementById('cart-coupon-apply').addEventListener('click', () => applyCoupon(cartCouponInput.value));
+      document.querySelectorAll('[data-apply-coupon]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          applyCoupon(btn.dataset.applyCoupon);
+          openCart();
+        });
+      });
+
+      document.getElementById('cart-whatsapp-checkout').addEventListener('click', () => {
+        if (cart.length === 0) return showToast('Add an item to your cart first');
+        const lines = cart.map((i) => `• ${i.name}${i.meta ? ` (${i.meta})` : ''} × ${i.qty} — ₹${i.price * i.qty}`).join('\n');
+        const msg = `Hello Magic Box, I want to place an order:\n${lines}\n\nFulfillment: ${cartFulfillment.value}\nSlot: ${cartSlot.value}${activeCoupon ? `\nCoupon: ${activeCoupon}` : ''}\nTotal: ${cartTotalEl.textContent}\n\nPlease confirm availability.`;
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      });
+
+      /* ---------- INTERACTIVE BUILD YOUR MAGIC BOX ---------- */
+      const snackPool = [
+        { name: 'Masala Chips', img: 'Masala Chips-clean.webp', diet: 'Pure Veg' },
+        { name: 'Crispy Sev', img: 'Crispy Sev.webp', diet: 'Pure Veg' },
+        { name: 'Kaju Katli', img: 'Kaju Katli.webp', diet: 'Pure Veg' },
+        { name: 'Iced Coffee', img: 'Iced Coffee.webp', diet: 'Pure Veg' },
+      ];
+
+      let builderState = {
+        label: 'Classic Box',
+        price: 349,
+        slots: 6,
+        diet: 'Pure Veg',
+        items: [snackPool[0], snackPool[1], snackPool[2], snackPool[3]],
+      };
+
+      const builderCatalogEl = document.getElementById('builder-catalog');
+      const builderTrayEl = document.getElementById('builder-tray-grid');
+      const trayTitleEl = document.getElementById('tray-title');
+      const trayDietEl = document.getElementById('tray-diet-label');
+      const progressLabelEl = document.getElementById('builder-progress-label');
+      const progressBarEl = document.getElementById('builder-progress-bar');
+      const liveTotalEl = document.getElementById('builder-live-total');
+
+      function renderBuilder() {
+        trayTitleEl.textContent = `Your ${builderState.label} Tray`;
+        trayDietEl.textContent = `Preference: ${builderState.diet}`;
+        liveTotalEl.textContent = `₹${builderState.price}`;
+
+        const filled = builderState.items.length;
+        const pct = Math.min(100, (filled / builderState.slots) * 100);
+        progressLabelEl.textContent = `${filled} / ${builderState.slots} filled`;
+        progressBarEl.style.width = `${pct}%`;
+
+        // Catalog picker (Warm Cream tiles on Warm Almond card)
+        builderCatalogEl.innerHTML = snackPool.map((item, idx) => `
+          <button type="button" data-pick-snack="${idx}" class="group bg-cream-100 hover:bg-cream-50 border border-card-border hover:border-saffron-500/70 rounded-xl p-2.5 text-center transition-all flex flex-col items-center gap-1.5">
+            <img src="${item.img}" alt="${item.name}" class="w-12 h-12 rounded-lg object-cover ring-1 ring-inset ring-cocoa-900/10">
+            <span class="text-xs font-bold text-cocoa-900 leading-tight">${item.name}</span>
+            <span class="text-[0.6875rem] font-semibold text-saffron-600">+ Add</span>
+          </button>
+        `).join('');
+
+        // Tray slots (Warm Almond filled slots inside Warm Cream tray)
+        let slotsHtml = '';
+        for (let i = 0; i < builderState.slots; i++) {
+          const item = builderState.items[i];
+          if (item) {
+            slotsHtml += `
+              <div class="relative bg-card border border-card-border rounded-xl p-2.5 flex flex-col items-center justify-center gap-1.5 text-center">
+                <button type="button" data-remove-slot="${i}" aria-label="Remove ${item.name}" class="absolute top-1.5 right-1.5 w-5 h-5 rounded-full bg-cream-100 hover:bg-nonveg hover:text-white text-cocoa-700 inline-flex items-center justify-center text-xs transition-colors">×</button>
+                <img src="${item.img}" alt="${item.name}" class="w-12 h-12 rounded-lg object-cover ring-1 ring-inset ring-cocoa-900/10">
+                <span class="text-xs font-bold text-cocoa-900 leading-tight">${item.name}</span>
+              </div>`;
+          } else {
+            slotsHtml += `
+              <div class="border border-dashed border-cocoa-500/45 bg-card/35 rounded-xl p-2.5 flex flex-col items-center justify-center gap-1 text-center min-h-[104px] text-cocoa-500">
+                <span class="material-symbols-outlined text-[1.25rem]" aria-hidden="true">add_circle</span>
+                <span class="text-xs font-semibold">Slot ${i + 1}</span>
+              </div>`;
+          }
+        }
+        builderTrayEl.innerHTML = slotsHtml;
+      }
+
+      document.querySelectorAll('[data-size-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-size-btn]').forEach((b) => {
+            b.className = 'builder-size-btn border border-card-border bg-cream-100 hover:border-cocoa-900/35 text-cocoa-900 rounded-xl p-3 text-left transition-all';
+            b.querySelector('span:last-child').className = 'block text-xs text-cocoa-700/80 mt-0.5';
+          });
+          btn.className = 'builder-size-btn border-2 border-saffron-500 bg-cream-50 text-cocoa-900 rounded-xl p-3 text-left transition-all';
+          btn.querySelector('span:last-child').className = 'block text-xs text-saffron-600 font-semibold mt-0.5';
+
+          builderState.label = btn.dataset.label;
+          builderState.price = Number(btn.dataset.price);
+          builderState.slots = Number(btn.dataset.slots);
+          if (builderState.items.length > builderState.slots) {
+            builderState.items = builderState.items.slice(0, builderState.slots);
+          }
+          renderBuilder();
+        });
+      });
+
+      document.querySelectorAll('[data-diet-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-diet-btn]').forEach((b) => {
+            b.className = 'builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border border-card-border bg-cream-100 text-cocoa-700 hover:border-cocoa-900/35 transition-all';
+          });
+          const diet = btn.dataset.dietBtn;
+          builderState.diet = diet;
+          if (diet === 'Pure Veg') {
+            btn.className = 'builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border-2 border-veg bg-veg/10 text-veg transition-all';
+          } else if (diet === 'Non-Veg') {
+            btn.className = 'builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border-2 border-nonveg bg-nonveg/10 text-nonveg transition-all';
+          } else {
+            btn.className = 'builder-diet-btn inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border-2 border-cocoa-900 bg-cocoa-900 text-cream-100 transition-all';
+          }
+          renderBuilder();
+        });
+      });
+
+      builderCatalogEl.addEventListener('click', (e) => {
+        const pick = e.target.closest('[data-pick-snack]');
+        if (!pick) return;
+        if (builderState.items.length >= builderState.slots) {
+          return showToast(`Tray is full (${builderState.slots}/${builderState.slots}). Switch to Jumbo or remove an item.`);
+        }
+        builderState.items.push(snackPool[Number(pick.dataset.pickSnack)]);
+        renderBuilder();
+      });
+
+      builderTrayEl.addEventListener('click', (e) => {
+        const rem = e.target.closest('[data-remove-slot]');
+        if (!rem) return;
+        builderState.items.splice(Number(rem.dataset.removeSlot), 1);
+        renderBuilder();
+      });
+
+      document.getElementById('clear-tray-btn').addEventListener('click', () => {
+        builderState.items = [];
+        renderBuilder();
+      });
+
+      document.getElementById('add-custom-box-btn').addEventListener('click', () => {
+        if (builderState.items.length === 0) return showToast('Pick at least 1 item for your Magic Box');
+        const summary = builderState.items.map((i) => i.name).join(', ');
+        addToCart({
+          id: `custom-${builderState.label}-${Date.now()}`,
+          name: `Custom ${builderState.label} (${builderState.diet})`,
+          meta: `${builderState.items.length}/${builderState.slots}: ${summary}`,
+          price: builderState.price,
+          img: 'hero-img.webp',
+        });
+        openCart();
+      });
+
+      document.getElementById('whatsapp-custom-box-btn').addEventListener('click', () => {
+        const summary = builderState.items.length ? builderState.items.map((i) => i.name).join(', ') : 'Chef selection';
+        const msg = `Hello Magic Box, I built a Custom ${builderState.label} (₹${builderState.price}, ${builderState.diet}) with: ${summary}. Please confirm Pune delivery.`;
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      });
+
+      /* ---------- QUICK SEARCH MODAL ---------- */
+      const searchModal = document.getElementById('search-modal');
+      const searchInput = document.getElementById('search-input');
+      const searchResults = document.getElementById('search-results');
+      const catalogProducts = Array.from(document.querySelectorAll('[data-product-card]')).map((el) => ({
+        name: el.dataset.name,
+        price: el.dataset.price,
+        el,
+      }));
+
+      function renderSearch(q) {
+        const term = q.trim().toLowerCase();
+        const matches = catalogProducts.filter((p) => !term || p.name.toLowerCase().includes(term));
+        searchResults.innerHTML = matches.length
+          ? matches.map((m, i) => `
+              <button type="button" data-search-jump="${i}" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-card flex items-center justify-between text-sm transition-colors">
+                <span class="font-semibold text-cocoa-900">${m.name}</span>
+                <span class="font-display font-bold text-saffron-600 tabular-nums">₹${m.price}</span>
+              </button>`).join('')
+          : `<p class="p-4 text-center text-xs text-cocoa-500">No matching boxes found.</p>`;
+
+        searchResults.querySelectorAll('[data-search-jump]').forEach((btn, idx) => {
+          btn.addEventListener('click', () => {
+            searchModal.classList.add('hidden');
+            matches[idx].el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+      }
+
+      document.getElementById('open-search-btn').addEventListener('click', () => {
+        searchModal.classList.remove('hidden');
+        renderSearch('');
+        setTimeout(() => searchInput.focus(), 50);
+      });
+      document.getElementById('close-search-btn').addEventListener('click', () => searchModal.classList.add('hidden'));
+      document.getElementById('search-backdrop').addEventListener('click', () => searchModal.classList.add('hidden'));
+      searchInput.addEventListener('input', (e) => renderSearch(e.target.value));
+
+      /* ---------- CORPORATE BULK MODAL ---------- */
+      const bulkModal = document.getElementById('bulk-modal');
+      document.querySelectorAll('[data-open-bulk-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          bulkModal.classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+      function closeBulk() {
+        bulkModal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+      document.getElementById('close-bulk-btn').addEventListener('click', closeBulk);
+      document.getElementById('bulk-backdrop').addEventListener('click', closeBulk);
+
+      document.getElementById('bulk-quote-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        const msg = `Hello Magic Box Corporate Desk!\nName: ${fd.get('name')}\nCompany: ${fd.get('company') || 'N/A'}\nPhone: ${fd.get('phone')}\nEvent: ${fd.get('eventType')}\nBoxes: ${fd.get('boxes')}\nBudget: ${fd.get('budget')}\nLocation/Notes: ${fd.get('location') || 'Pune'}`;
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+        closeBulk();
+        showToast('Opening WhatsApp Bulk Desk...');
+      });
+
+      /* ---------- ESCAPE KEY CLOSES MODALS ---------- */
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeCart();
+          closeBulk();
+          searchModal.classList.add('hidden');
+        }
+      });
+
+      renderCart();
+      renderBuilder();
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="preloader.js"></script>
+  <script src="animations.js"></script>
+</body>
+
+</html>
