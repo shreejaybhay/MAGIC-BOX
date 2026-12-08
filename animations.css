@@ -94,3 +94,124 @@ header.mb-scrolled {
   box-shadow: 0 10px 30px -16px rgba(43, 17, 5, 0.14);
   border-bottom-color: #DECBA4;
 }
+
+/* ==========================================================================
+   SECTION 4: SHOP BY CATEGORY — Editorial Shutter & Arrow Pass-Through
+   ========================================================================== */
+
+.mb-cat-photo {
+  --mb-cat-clip: 0%;
+  --mb-cat-radius: 0.75rem;
+  clip-path: inset(var(--mb-cat-clip) 0% 0% 0% round var(--mb-cat-radius));
+  will-change: clip-path;
+}
+
+.mb-cat-photo img {
+  will-change: transform;
+}
+
+/* Trigger stationary arrow pass-through when hovering anywhere on the card */
+.mb-cat-card-hover:hover .mb-arrow-main,
+.mb-cat-card-hover:focus-visible .mb-arrow-main {
+  transform: translateX(125%);
+}
+
+.mb-cat-card-hover:hover .mb-arrow-clone,
+.mb-cat-card-hover:focus-visible .mb-arrow-clone {
+  transform: translateX(0%);
+}
+
+/* ==========================================================================
+   SECTION 5: BEST SELLERS — Shutter, Content Cascade & Cart Pulse
+   ========================================================================== */
+
+.mb-bs-photo {
+  --mb-bs-clip: 0%;
+  --mb-bs-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+  clip-path: inset(var(--mb-bs-clip) 0% 0% 0% round var(--mb-bs-radius));
+  will-change: clip-path;
+}
+
+.mb-bs-photo img {
+  will-change: transform;
+}
+
+/* Header cart badge momentary pulse on adding an item */
+@keyframes mbCartPulse {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+.mb-cart-bump {
+  animation: mbCartPulse 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   SECTION 6: POPULAR CURATED MAGIC BOXES — Photo Shutter & Micro-Cascade
+   ========================================================================== */
+
+.mb-curated-photo {
+  --mb-curated-clip: 0%;
+  --mb-curated-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+  clip-path: inset(var(--mb-curated-clip) 0% 0% 0% round var(--mb-curated-radius));
+  will-change: clip-path;
+}
+
+.mb-curated-photo img {
+  will-change: transform;
+}
+
+/* ==========================================================================
+   SECTION 7: BUILD YOUR MAGIC BOX — Workbench Shutter & Sealed Box Sheen
+   ========================================================================== */
+
+/* Architectural shutter for the live kraft box summary card */
+.mb-builder-tray-shutter {
+  --mb-tray-clip: 0%;
+  --mb-tray-radius: 1.5rem;
+  clip-path: inset(var(--mb-tray-clip) 0% 0% 0% round var(--mb-tray-radius));
+  will-change: clip-path;
+}
+
+/* Smooth GPU fill for any capacity progress bar inside the builder */
+#build-your-box [role="progressbar"],
+#build-your-box [id*="progress"] > div,
+#build-your-box .h-2 > div,
+#build-your-box .h-2\.5 > div {
+  transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* One-shot warm saffron sheen when custom box is full / ready to seal */
+.mb-seal-ready {
+  position: relative;
+  overflow: hidden;
+}
+
+.mb-seal-ready::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(251, 243, 222, 0.34) 50%,
+    transparent 80%
+  );
+  transform: translateX(-130%);
+}
+
+.mb-seal-ready.mb-run-sheen::after {
+  animation: mbBoxSealSheen 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes mbBoxSealSheen {
+  to {
+    transform: translateX(130%);
+  }
+}
